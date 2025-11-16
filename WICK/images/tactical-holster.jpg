@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tactical Holster </title>
+    <style>
+        body { 
+            margin: 0; 
+            padding: 0; 
+            background: rgb(55, 53, 81); 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            height: 100vh; 
+            font-family: Arial, sans-serif; 
+        }
+        .placeholder { 
+            color: white; 
+            text-align: center; 
+            padding: 20px; 
+            border: 2px dashed rgba(255,255,255,0.5); 
+        }
+    </style>
+</head>
+<body>
+    <div class='placeholder'>
+        <h2>Tactical Holster </h2>
+        <p>Product Image Placeholder</p>
+    </div>
+</body>
+</html>

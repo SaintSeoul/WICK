@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bulletproof Vest </title>
+    <style>
+        body { 
+            margin: 0; 
+            padding: 0; 
+            background: rgb(81, 80, 67); 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            height: 100vh; 
+            font-family: Arial, sans-serif; 
+        }
+        .placeholder { 
+            color: white; 
+            text-align: center; 
+            padding: 20px; 
+            border: 2px dashed rgba(255,255,255,0.5); 
+        }
+    </style>
+</head>
+<body>
+    <div class='placeholder'>
+        <h2>Bulletproof Vest </h2>
+        <p>Product Image Placeholder</p>
+    </div>
+</body>
+</html>
